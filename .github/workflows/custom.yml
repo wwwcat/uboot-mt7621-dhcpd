@@ -7,7 +7,7 @@ on:
         description: 'Device Model'
         required: true
         type: string
-        default: 'ZTE_E8820S'
+        default: 'WTC_181'
       flash:
         description: 'Flash Type'
         required: true
@@ -21,17 +21,17 @@ on:
         description: 'MTD Partitions'
         required: true
         type: string
-        default: '512k(u-boot),512k(u-boot-env),256k(factory),-(firmware)'
+        default: '512k(u-boot),512k(u-boot-env),512(factory),-(firmware)'
       kernel_offset:
         description: 'Kernel Load Address'
         required: true
         type: string
-        default: '0x140000'
+        default: '0x180000'
       gpio_config:
         description: 'GPIO Config (format: reset_pin,sysled_pin)'
         required: true
         type: string
-        default: '18,3'
+        default: '8,3'
       cpufreq:
         description: 'CPU Frequency (400 - 1200)'
         required: true
